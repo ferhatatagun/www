@@ -47,3 +47,11 @@ App Store Connect mevcut iPhone görsellerini Duo boyutlarına otomatik ölçekl
 - Companion pane: hesap şeridi, karalama defteri, çevirici, panoya geçmiş.
 - Video+not (zaman damgalı), Cook-along (üstte video, altta adım/zamanlayıcı, StandBy), Paper Reader (şekil/dipnot sabitleyici), iki sayfalı okuyucu (CBZ/EPUB/PDF, yerel dosya).
 - Duo'da iki kişilik masa oyunları (7.6" yatan ekran). Playable-ad/Scenario hattı ileride tanıtım varlığı üretmek için.
+
+## Skill'ler
+- `duo-store-screenshots` için spec: .claude/notes/duo-screenshot-skill-spec.md (SKILL.md henüz yok).
+- Uber'den ders (uber.com/us/en/blog/optimizing-ubers-agent-skills): spec önce yazılır; sabit adımlar script'e verilir; skill'in değeri ablation ile ölçülür (skill'li/skill'siz); kendi hatasını ajan raporlar; eval'in %100 geçmesi şüphelidir.
+
+## Papercut günlüğü
+Oturum sonunda, ajan veya araç tökezlemelerini buraya tek satır ekle: tarih, ne denendi, ne beklendi, ne oldu, çözüm. Yeni skill yazarken önce burayı oku.
+- 2026-11-19: Gist özeti için kullanılan fetch aracı sayfanın bir kısmını model özeti olarak döndürdü; özet ile birebir metin çelişebilir, komutları birebir metinden doğrula.
