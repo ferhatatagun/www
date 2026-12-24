@@ -43,6 +43,7 @@ import post24EnRaw from '$lib/md/blog/two-ai-vulnerabilities-that-never-throw-en
 import postTr18Raw from '$lib/md/blog/hic-exception-firlatmayan-iki-yapay-zeka-acigi.md?raw';
 import postTr19Raw from '$lib/md/blog/nominal-getiri-bir-yalandir.md?raw';
 import postTr20Raw from '$lib/md/blog/bir-odeme-karari-skoru-122-puan-oynatti.md?raw';
+import postTr21Raw from '$lib/md/blog/mac-disk-doldu-ios-gelistirici.md?raw';
 
 /**
  * Blog post metadata and optional raw markdown content.
@@ -64,6 +65,7 @@ export interface BlogPost {
 }
 
 const contentMap: Record<string, string> = {
+	'mac-disk-doldu-ios-gelistirici': postTr21Raw,
 	'bir-odeme-karari-skoru-122-puan-oynatti': postTr20Raw,
 	'nominal-getiri-bir-yalandir': postTr19Raw,
 	'yapay-zeka-ve-yazilim-gelistirme-2024': post1Raw,
@@ -117,6 +119,14 @@ const contentMapEn: Record<string, string> = {
 export const title = 'Blog';
 
 export const items: BlogPost[] = [
+	{
+		slug: 'mac-disk-doldu-ios-gelistirici',
+		title: "Mac'te disk doldu uyarısı: iOS geliştiricisinin yerini ne yiyor",
+		excerpt:
+			"2,7 GB boş alan uyarısıyla başladı. Simülatörler, DerivedData ve önbellekler diski nasıl dolduruyor, veri kaybetmeden nasıl yer açılır? Güvenli silme sırası, kimsenin söylemediği üç tuzak ve bunu yapan açık kaynak aracım: devdisk-doctor.",
+		date: '2026-12-24',
+		tags: ['macOS', 'iOS', 'Xcode', 'Developer Tools', 'Claude', 'Open Source']
+	},
 	{
 		slug: 'bir-odeme-karari-skoru-122-puan-oynatti',
 		title: 'Bir ödeme kararı skoru 122 puan oynattı',
