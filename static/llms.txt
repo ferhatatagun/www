@@ -1,0 +1,17 @@
+# Ferhat Atagün
+
+> Independent developer of iPhone apps and games. No accounts.
+
+## Apps on the App Store
+
+- [Block Jam: Slide Puzzle for iPhone](https://ferhatatagun.com/games/block-jam/): Block Jam: Slide Puzzle is a free iPhone puzzle game. Slide colored blocks to the matching gate and clear the board before time runs out. Try a mini puzzle right here. App Store: https://apps.apple.com/app/id6834148347
+- [Tiny Fin: Grow Big Fish Game for iPhone](https://ferhatatagun.com/games/tiny-fin/): Tiny Fin is a calm, ad-free fish game for kids. Swim, eat smaller fish, grow and evolve across 12 levels and 3 ocean worlds. App Store: https://apps.apple.com/app/id6836974996
+- [Calm Solitaire & Sudoku for iPhone](https://ferhatatagun.com/games/studio/): Calm Solitaire & Sudoku: Klondike, FreeCell, Sudoku and Block Sudoku for iPhone. Calm play, with a few ads between games. App Store: https://apps.apple.com/app/id6832020920
+- [Unsolve: Reverse Sudoku for iPhone](https://ferhatatagun.com/games/unsolve/): Unsolve is Sudoku backwards: erase numbers from a solved grid until only one answer is left. A new grid every day. Free for 15 days with a few ads; one purchase removes them. No account. App Store: https://apps.apple.com/app/id6839292438
+- [Read & Learn: English Reader for iPhone](https://ferhatatagun.com/games/read-learn/): Read English text, tap any word for its translation, save it as a flashcard and review with spaced repetition. Built for iPhone, iPad and Duo. No account, works offline for review. App Store: https://apps.apple.com/app/id6839280800
+
+## Other
+
+- [All games](https://ferhatatagun.com/games/)
+- [hangihesaplama](https://hangihesaplama.com): Turkish calculator app and website. App Store: https://apps.apple.com/app/id6832010570
+- [Blog](https://ferhatatagun.com/blog)
