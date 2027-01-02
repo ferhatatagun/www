@@ -50,6 +50,7 @@ export const GET: RequestHandler = async ({ url }) => {
 		{ path: '/games/read-learn/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
 		{ path: '/games/causeway-crowd/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
 		{ path: '/games/color-rush/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
+		{ path: '/games/tidemend/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
 		{ path: '/games/cue-prompter/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
 		{ path: '/games/gecenil/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
 		{ path: '/games/gulp-hole/', lastmod: buildDate, priority: '0.6', changefreq: 'monthly' },
